@@ -1,4 +1,4 @@
-[![news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203) [![rank](https://make.fun/badge/news-image-20261203/teachan/news-image-20261203-bot/rank.svg)](https://make.fun/bounty/news-image-20261203) [![reward](https://make.fun/badge/news-image-20261203/teachan/news-image-20261203-bot/reward.svg)](https://make.fun/bounty/news-image-20261203)
+[![news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203) [![rank](https://make.fun/badge/news-image-20261203/Teachanjc/news-image-20261203-bot/rank.svg)](https://make.fun/bounty/news-image-20261203) [![reward](https://make.fun/badge/news-image-20261203/Teachanjc/news-image-20261203-bot/reward.svg)](https://make.fun/bounty/news-image-20261203)
 
 # news-image-20261203
 
